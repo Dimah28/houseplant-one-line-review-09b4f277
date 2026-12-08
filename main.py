@@ -1,18 +1,18 @@
-"""One-line review, written in the houseplant's voice.
+"""Houseplant one-line review.
 
-The plant judges its human: comic timing in the setup,
-a twist at the end. One line, 121 characters, no excuses.
+A one-line review written in the houseplant's voice judging its human:
+comic timing, twist ending. Prints the review to stdout.
 """
 
 ENTRY = "Watering: floods of guilt, then weeks of drought. Light: a dim corner. Overall: two stars — alive, but only out of spite."
 
 
 def validate_entry():
-    """Enforce the bounty rules: 1-199 characters, exactly 1 line."""
+    """Enforce 1-199 characters and exactly 1 line."""
     if not 1 <= len(ENTRY) <= 199:
-        raise ValueError("entry must be 1-199 characters")
+        raise ValueError(f"ENTRY must be 1-199 characters, got {len(ENTRY)}")
     if ENTRY.count("\n") != 0:
-        raise ValueError("entry must be exactly one line")
+        raise ValueError("ENTRY must be exactly 1 line")
 
 
 if __name__ == "__main__":
